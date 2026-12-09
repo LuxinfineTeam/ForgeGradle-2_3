@@ -1,3 +1,6 @@
+# Репозиторий больше не поддерживается
+Поддержка 1.12.2 внедрена в https://github.com/LuxinfineTeam/ForgeGradle-1_2 - рекомендуется перейти на этот репозиторий
+
 # ForgeGradle 2.3 extended
 Это форк проекта https://github.com/anatawa12/ForgeGradle-2.3/
 
